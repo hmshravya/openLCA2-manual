@@ -1,7 +1,5 @@
 # Build your own custom widgets in openLCA (openLCA v2.6.2 onwards)
-
 When you repeat a task in openLCA, you can now build a widget, using natural language to enable this workflow and reuse the wudget when you need to repeat it. A widget is a small app that works with your active database. Describe what you want to select, what the tool should do, and what you want to see at the end. 
-
 Internally, they use a shared IPC server so they can read and write data sets or run calculations via the IPC protocol, giving you very advanced capabilities to build what you need and design highly customised workflows. They use web technology and can be displayed directly in openLCA via an embedded browser widget or opened in an external browser.
 
 Widgets are currently an experimental feature that needs to be enabled under File \> Preferences \> Experimental features \> Enable widget tooling:
